@@ -23,8 +23,8 @@
       <nav>
         <ul>
           <li><a href="index.html">Work</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
+
+          <li><a href="#form" class="skip-link">Contact</a></li>
         </ul>
       </nav>
     </header>
@@ -68,23 +68,24 @@
             error maxime nostrum harum libero voluptatem ab quia nulla minus
             iusto ullam?
           </p>
-          <p>More content goes here.</p>
-        </section>
-        <!-- Optional: Comments section -->
-        <section aria-label="Comments">
-          <h4>Comments</h4>
-          <p>Comment 1: Great post!</p>
         </section>
       </article>
+      <main id="form"></main>
+       <section id="contact" aria-labelledby="contact-heading">
+        <div id="contact-start">
+          <h2 id="contact-heading">Get in touch</h2>
+       <form action="https://formspree.io/f/xgaywpjj" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required /><br />
 
-      <!-- Optional: Sidebar with related content -->
-      <aside>
-        <h3>Related Links</h3>
-        <ul>
-          <li><a href="#">Link 1</a></li>
-          <li><a href="#">Link 2</a></li>
-        </ul>
-      </aside>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required /><br />
+
+        <label for="message">Send a message</label>
+        <input type="text" id="message" name="message" required /><br />
+       </form>
+       <button id="Send" type="button">Send!</button>
+      </section>
     </main>
 
     <footer>
