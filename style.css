@@ -1,5 +1,6 @@
 :root {
   /* Neutral (Slate) */
+  --neutral-00: #e8ebf0;
   --neutral-50: #d8dce3;
   --neutral-100: #c8cdd5;
   --neutral-150: #b8bec8;
@@ -64,7 +65,7 @@ a {
 }
 
 body {
-  background-color: var(--neutral-50);
+  background-color: var(--neutral-00);
   font-family: var(--font-body);
   font-size: var(--size-body);
   line-height: var(--leading-body);
@@ -104,4 +105,16 @@ button:hover {
   background-color: var(--accent-500);
   color: var(--neutral-50);
   font-family: var(--font-body);
+}
+nav a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+}
+.skip:focus {
+  left: 1rem;
 }
