@@ -10,9 +10,6 @@ const linkType = document.querySelector("#type");
 const buttonType = document.querySelector("#reading");
 
 buttonType.addEventListener("click", function () {
-  if (linkType.getAttribute("href") === "") {
-    linkType.setAttribute("href", "type.css");
-  } else {
-    linkType.setAttribute("href", "");
-  }
+  const isReading = linkType.getAttribute("href") === "type.css";
+  linkType.setAttribute("href", isReading ? "" : "type.css");
 });
